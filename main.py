@@ -85,7 +85,7 @@ class PresentationTimer:
             self.root,
             text="15:00",
             font=("Arial", 45, "bold"),
-            fg="green"
+            fg="pink"
         )
         self.timer_label.pack(pady=20)
 
